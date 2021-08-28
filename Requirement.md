@@ -1,8 +1,4 @@
-* Clear
-* Consistent
-* Complete
-* Feasible
-* Necessary
-* Unambiguous
-* Singular (one requirement is one thing)
-* Testable
+* Can be used to create and share survey.
+* Can receive votes from KU's student.
+* Friendly User's Interface.
+* Can provide survey result.
