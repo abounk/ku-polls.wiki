@@ -10,6 +10,7 @@
 * Only an authenticated user can submit a vote.
 * A user can change his/her vote on a poll, and his/her new vote replaces the old one.
 * Vote can be changed only during a poll’s voting period.
+* Logging
 
 # Acceptance Criteria
 * All test case passes.
