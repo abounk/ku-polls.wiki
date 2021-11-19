@@ -1,8 +1,11 @@
-1. Can be used to create and share survey    
-    * The survey should be easy to create and share.    
-2. Can receive votes from KU's student    
-    * This program can receive data from any KU's student.    
-3. Friendly User's Interface    
-    * The user interface should not be overly complicated.    
-4. Can provide survey result    
-    * The result can be shown in graph or other layout.
+1.The application can display a list of polls.
+
+2. The polls that are not available can't be voted on.
+
+3. All available polls can be voted on.
+
+4. Users can change their votes until the poll duration is over.
+
+5. After clicking on the available poll, the application will redirect users to the poll detail page.
+
+6. If the user is not yet authenticated, the user will be redirected to a login page when submitting the vote.
