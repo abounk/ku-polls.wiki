@@ -1,4 +1,4 @@
-1.The application can display a list of polls.
+1. The application can display a list of polls.
 
 2. The polls that are not available can't be voted on.
 
